@@ -1,0 +1,17 @@
+NEW AI CHECKS ADDED
+
+1. Toxic word detection
+2. Spam phrase detection
+3. Duplicate title detection
+4. Plagiarism risk
+5. Short content detection
+6. Excessive CAPS detection
+7. Repeated character spam detection
+8. Formatting quality check
+9. Readability score
+10. Better moderation scoring
+
+Restart backend after update:
+
+cd backend
+node server.js
